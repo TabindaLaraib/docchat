@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DocChat.Api/DocChat.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/DocChat.Tests/">
+    <Project Path="tests/DocChat.Tests/DocChat.Test.csproj" />
+  </Folder>
+</Solution>
